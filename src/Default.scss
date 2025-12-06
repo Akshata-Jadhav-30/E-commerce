@@ -1,0 +1,52 @@
+$blue-color:#1e1ed9c9 ;
+$box-shadow:1px 4px 8px #afafb31a ;
+
+.border-gray{
+    border: 1px solid gray;
+}
+
+.single-image{
+    width:300px;
+    height: 250px;
+    border-radius: 8px;
+    image-rendering: -webkit-optimize-contrast;
+}
+.active-catgegoryBtn-cls{
+    background-color: $blue-color;
+    color: #fffefe;
+}
+.catgegoryBtn-cls{
+    border: 1px solid $blue-color;
+    border-radius: 8px;
+    margin: 8px 8px;
+    width: 100%;
+}
+.cart-totals{
+   display: flex; 
+   flex-direction: column;
+   align-items: end;
+}
+.cart-row{
+  
+     button{
+        display: flex;
+  justify-content: center;
+  align-items: center;
+     }
+     td{
+        height: 80px;
+     }
+}
+
+.btn-small{
+    height: 32px;
+}
+.btn-blue{
+    background-color: $blue-color;
+    color: #e6e6e6;
+   
+&:hover{
+    background-color: #fffefe;
+    color:$blue-color;
+}
+}

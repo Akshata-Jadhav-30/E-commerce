@@ -1,0 +1,285 @@
+
+[
+    {
+        "id": 1,
+        "name": "Alpha Laptop",
+        "company": "Dell",
+        "price": 18817,
+        "image": "img2.jpg",
+        "category": "laptop",
+        "stock":5,
+        "featured": false
+    },
+    {
+        "id": 2,
+        "name": "s24",
+        "company": "Samsung",
+        "price": 17947,
+        "image": "img9.jpg",
+        "category": "mobile",
+        "stock":8,
+        "featured": false
+    },
+    {
+        "id": 3,
+        "name": "Nova Laptop",
+        "company": "Dell",
+        "price": 79815,
+        "image": "img3.jpg",
+        "category": "laptop",
+        "stock":6,
+        "featured": true
+    },
+    {
+        "id": 4,
+        "name": "LiteX Laptop",
+        "company": "Dell",
+        "price": 65163,
+        "image": "img4.jpg",
+        "category": "laptop",
+        "stock":5,
+        "featured": false
+    },
+    {
+        "id": 5,
+        "name": "Bag Accessories",
+        "company": "ElectroHub",
+        "price": 37617,
+        "image": "img23.jpg",
+        "category": "accessories",
+        "stock":8,
+        "featured": false
+    },
+    {
+        "id": 6,
+        "name": "Galaxy Watch",
+        "company": "Sumsung",
+        "price": 9584,
+        "image": "img15.jpg",
+        "category": "watch",
+        "stock":9,
+        "featured": false
+    },
+    {
+        "id": 7,
+        "name": "Galaxy Watch",
+        "company": "Samsung",
+        "price": 86397,
+        "image": "img15.jpg",
+        "category": "watch",
+        "stock":7,
+        "featured": false
+    },
+    {
+        "id": 8,
+        "name": "Echo Laptop",
+        "company": "hp",
+        "price": 73182,
+        "image": "img5.jpg",
+        "category": "laptop",
+        "stock":10,
+        "featured": false
+    },
+    {
+        "id": 9,
+        "name": "Matrix Watch",
+        "company": "Titan",
+        "price": 48537,
+        "image": "img16.jpg",
+        "category": "watch",
+        "stock":8,
+        "featured": true
+    },
+    {
+        "id": 10,
+        "name": "Laptop charger",
+        "company": "DynaTech",
+        "price": 64005,
+        "image": "img24.jpg",
+        "category": "accessories",
+        "stock":8,
+        "featured": false
+    },
+    {
+        "id": 11,
+        "name": "Samsung note",
+        "company": "Samsung",
+        "price": 39597,
+        "image": "img10.jpg",
+        "category": "mobile",
+         "stock":8,
+        "featured": true
+    },
+    {
+        "id": 12,
+        "name": "iphone 15",
+        "company": "Apple",
+        "price": 79288,
+        "image": "img11.jpg",
+        "category": "mobile",
+         "stock":8,
+        "featured": true
+    },
+    {
+        "id": 13,
+        "name": "Aero Accessories",
+        "company": "ElectroHub",
+        "price": 63787,
+        "image": "img25.jpg",
+        "category": "accessories",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 14,
+        "name": "iphone 16",
+        "company": "Apple",
+        "price": 49994,
+        "image": "img12.jpg",
+        "category": "mobile",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 15,
+        "name": "GearOne Accessories",
+        "company": "NeoCorp",
+        "price": 78404,
+        "image": "img26.jpg",
+        "category": "accessories",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 16,
+        "name": "Titan watch",
+        "company": "Titan",
+        "price": 17900,
+        "image": "img17.jpg",
+        "category": "watch",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 17,
+        "name": "CoreX Laptop",
+        "company": "Apple",
+        "price": 49487,
+        "image": "img7.jpg",
+        "category": "laptop",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 18,
+        "name": "UltraGo Accessories",
+        "company": "Smartify",
+        "price": 62384,
+        "image": "img27.jpg",
+        "category": "accessories",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 19,
+        "name": "SE 3",
+        "company": "Apple",
+        "price": 67311,
+        "image": "img18.jpg",
+        "category": "watch",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 20,
+        "name": "Prime Accessories",
+        "company": "ElectroHub",
+        "price": 11103,
+        "image": "img28.jpg",
+        "category": "accessories",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 21,
+        "name": "Series 11",
+        "company": "Apple",
+        "price": 44109,
+        "image": "img19.jpg",
+        "category": "watch",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 22,
+        "name": "Titan Mechanical",
+        "company": "Titan",
+        "price": 71672,
+        "image": "img22.jpg",
+        "category": "watch",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 23,
+        "name": "Note 13",
+        "company": "mi",
+        "price": 33540,
+        "image": "img13.jpg",
+        "category": "mobile",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 24,
+        "name": "Sonic Watch",
+        "company": "Titan",
+        "price": 83653,
+        "image": "img21.jpg",
+        "category": "watch",
+         "stock":8,
+        "featured": false
+    },
+ 
+    {
+        "id": 26,
+        "name": "Optima Laptop",
+        "company": "hp",
+        "price": 81261,
+        "image": "img6.jpg",
+        "category": "laptop",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 27,
+        "name": "series 8",
+        "company": "Apple",
+        "price": 41344,
+        "image": "img18.jpg",
+        "category": "watch",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 28,
+        "name": "Boost Laptop",
+        "company": "Apple",
+        "price": 58153,
+        "image": "img9.jpg",
+        "category": "laptop",
+         "stock":8,
+        "featured": false
+    },
+    {
+        "id": 29,
+        "name": "Series 7",
+        "company": "Apple",
+        "price": 74846,
+        "image": "img20.jpg",
+        "category": "watch",
+        
+        "featured": false
+    }
+   
+]

@@ -1,0 +1,15 @@
+.heroSection-img{
+    width: 60%;
+}
+@media only screen and (min-width: 768px){
+    .mainpage-heading{
+        padding-left: 60px;
+    }
+
+}
+@media only screen and (max-width:768px){
+    .hero-section-row{
+        flex-direction: column-reverse;
+        padding: 24px;
+    }
+}
